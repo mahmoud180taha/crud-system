@@ -1,0 +1,188 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    overflow:hidden;
+}
+
+
+
+.background{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:blur(2px);
+    z-index:-2;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.55);
+    z-index:-1;
+}
+
+
+
+.logo{
+    position:fixed;
+    top:20px;
+    left:20px;
+    width:250px;
+    transition:.35s;
+}
+
+.logo:hover{
+    transform:scale(1.05);
+}
+
+
+.button{
+    position:fixed;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    padding:15px 150px;
+
+    border:none;
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#E76F51,#F4A261);
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.button:hover{
+
+    transform:
+    translate(-50%,-50%)
+    scale(1.08);
+
+    box-shadow:
+    0 15px 35px
+    rgba(231,111,81,.45);
+}
+
+.button:active{
+
+    transform:
+    translate(-50%,-50%)
+    scale(1.03);
+}
+
+.log-in{
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:40px;
+
+    font-weight:700;
+}
+
+.create-account{
+
+    position:fixed;
+
+    top:calc(50% + 75px);
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:#fff;
+
+    font-size:30px;
+    font-weight:600;
+
+    text-decoration:none;
+
+    letter-spacing:1px;
+
+    transition:.35s;
+}
+
+.create-account::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    bottom:-5px;
+
+    width:0;
+    height:2px;
+
+    background:#F4A261;
+
+    transform:translateX(-50%);
+
+    transition:.35s;
+}
+
+.create-account:hover{
+
+    color:#F4A261;
+
+    transform:
+    translateX(-50%)
+    translateY(-4px);
+
+    text-shadow:
+    0 0 15px rgba(244,162,97,.7);
+}
+
+.create-account:hover::after{
+
+    width:100%;
+}
+
+.description{
+
+    position:fixed;
+
+    left:40px;
+    right:40px;
+    bottom:25px;
+
+    padding:18px 22px;
+
+    border-radius:12px;
+
+    background:rgba(0,0,0,.18);
+
+    backdrop-filter:blur(4px);
+
+    color:#F8F9FA;
+
+    font-size:22px;
+
+    font-weight:500;
+
+    line-height:1.8;
+
+    text-align:justify;
+
+    text-shadow:
+    0 2px 8px rgba(0,0,0,.8);
+
+    transition:.35s;
+}
+
+.description:hover{
+
+    background:rgba(0,0,0,.28);
+
+    transform:translateY(-4px);
+}

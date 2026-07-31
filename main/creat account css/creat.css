@@ -1,0 +1,256 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#EAEAEA;
+    font-family:"Segoe UI",sans-serif;
+}
+
+
+.header{
+    position:relative;
+    width:100%;
+    height:80px;
+    overflow:visible;
+}
+
+.header-background{
+    width:100%;
+    height:80px;
+    object-fit:cover;
+    display:block;
+}
+
+.header::before{
+    content:"";
+    position:absolute;
+    bottom:-2px;
+    left:0;
+
+    width:100%;
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #ffb74d,
+        #ffd180,
+        #ffb74d,
+        transparent
+    );
+
+    box-shadow:
+    0 0 10px #ffb74d,
+    0 0 20px rgba(255,183,77,.8);
+}
+
+.header-content{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 40px;
+}
+
+
+
+.logo-image{
+    height:70px;
+    width:auto;
+    transition:.4s;
+    margin-top:8px
+}
+
+.logo-image:hover{
+    transform:scale(1.05);
+}
+
+
+.create-account-btn{
+    text-decoration:none;
+
+    padding:12px 24px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        135deg,
+        #ff8c42,
+        #ffb74d
+    );
+
+    color:white;
+    font-weight:600;
+
+    box-shadow:
+    0 5px 15px rgba(255,140,66,.4);
+
+    transition:.4s;
+}
+
+.create-account-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(255,140,66,.6);
+
+    background:linear-gradient(
+        135deg,
+        #ffb74d,
+        #ff8c42
+    );
+}
+
+
+.create-section{
+    text-align:center;
+    margin-top:70px;
+}
+
+.welcome-title{
+    font-size:42px;
+    font-weight:700;
+    color:#444;
+    margin-bottom:40px;
+    text-shadow:
+    0 3px 12px rgba(255,140,66,.3);
+}
+
+
+
+.create-box{
+
+    width: 550px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.12);
+
+    transition:.4s;
+}
+
+.create-box:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.15);
+}
+
+.create-box h2{
+
+    margin-bottom:25px;
+    color:#ff8c42;
+}
+
+
+
+.input-field{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f3f3f3;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.input-field:focus{
+
+    outline:none;
+
+    background:white;
+
+    border:2px solid #ffb74d;
+
+    box-shadow:
+    0 0 12px rgba(255,183,77,.4);
+}
+
+.i-have-account{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:#ff8c42;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+}
+
+.i-have-account:hover{
+
+    color:#ff6d00;
+
+    transform:translateY(-2px);
+}
+
+.enter-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    background:linear-gradient(
+        135deg,
+        #ff8c42,
+        #ffb74d
+    );
+
+    transition:.4s;
+}
+
+.enter-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(255,140,66,.5);
+
+    background:linear-gradient(
+        135deg,
+        #ffb74d,
+        #ff8c42
+    );
+}
